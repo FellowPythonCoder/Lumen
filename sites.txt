@@ -1,0 +1,57 @@
+# Lumen whitelist. Google's free engine allows 50 domains, so each line is a big umbrella domain.
+# One domain covers every page under it. Wikipedia is blocked automatically by make_annotations.py.
+# --- Space and Earth ---
+nasa.gov
+noaa.gov
+usgs.gov
+esa.int
+planetary.org
+epa.gov
+# --- History, government, civics ---
+loc.gov
+archives.gov
+history.state.gov
+icivics.org
+nps.gov
+# --- Museums and nature ---
+si.edu
+amnh.org
+nhm.ac.uk
+exploratorium.edu
+fi.edu
+sciencemuseum.org.uk
+metmuseum.org
+nga.gov
+fws.gov
+worldwildlife.org
+montereybayaquarium.org
+# --- Encyclopedias and general learning ---
+britannica.com
+nationalgeographic.com
+pbs.org
+khanacademy.org
+ed.ted.com
+oercommons.org
+# --- Science and health ---
+sciencenewsforstudents.org
+sciencebuddies.org
+phet.colorado.edu
+nih.gov
+cdc.gov
+energy.gov
+nsf.gov
+usda.gov
+# --- Math, reading, textbooks ---
+ck12.org
+openstax.org
+mathsisfun.com
+mathplayground.com
+readworks.org
+commonlit.org
+gutenberg.org
+storyonline.net
+starfall.com
+ducksters.com
+# --- Coding ---
+code.org
+scratch.mit.edu

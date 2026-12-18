@@ -6,13 +6,13 @@ Static site for GitHub Pages. All files sit in one folder.
 - style.css: light and dark themes
 - app.js: search logic. config.js: paste your search engine ID here
 - sites.json: curated results, topic overviews, daily facts
-- sites.txt and make_annotations.py: bulk whitelist tools
+- sites.txt: the 50 umbrella domains. make_annotations.py: prepares the paste files
 
 ## Publish
 Upload every file to a GitHub repo, then Settings > Pages > deploy from main, root folder.
 
-## Add thousands of sites
-1. Create a Programmable Search Engine set to specific sites.
-2. Edit sites.txt, then run: python3 make_annotations.py
-3. Upload the new annotations.xml in Advanced > Annotations.
-4. Turn SafeSearch on and paste the engine ID into config.js.
+## Set up the wider search (free tier: up to 50 domains)
+1. Go to programmablesearchengine.google.com and create a new engine using "Sites to search".
+2. Run: python3 make_annotations.py
+3. Paste sites_to_paste.txt into "Sites to search" and exclude_to_paste.txt into "Sites to exclude".
+4. Turn SafeSearch on, copy the Search engine ID, and paste it into config.js.

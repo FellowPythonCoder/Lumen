@@ -1,0 +1,39 @@
+{
+"facts":["Light from the Sun takes about 8 minutes to reach Earth.","Octopuses have three hearts.","A day on Venus is longer than its year.","Honey never spoils.","Bamboo can grow almost a meter in one day."],
+"topics":[
+{"name":"Space","keywords":["space","planet","planets","moon","sun","star","stars","galaxy","astronomy","mars","rocket"],"summary":"Space is everything beyond Earth's atmosphere: planets, moons, stars, and galaxies. Scientists study it with telescopes and spacecraft.","related":["Solar system","Mars","Black holes","Rockets"]},
+{"name":"Weather and climate","keywords":["weather","climate","storm","rain","hurricane","tornado","temperature"],"summary":"Weather is what the air is doing today. Climate is the pattern of weather in a place over many years.","related":["Water cycle","Hurricanes","Climate change"]},
+{"name":"Ocean","keywords":["ocean","sea","fish","whale","coral","marine","shark"],"summary":"Oceans cover about 70 percent of Earth and are home to most of its living things.","related":["Coral reefs","Whales","Water cycle"]},
+{"name":"Math","keywords":["math","fractions","algebra","geometry","multiplication","division","numbers"],"summary":"Math is the language of patterns and numbers. It helps us measure, build, and solve problems.","related":["Fractions","Geometry","Algebra"]},
+{"name":"History","keywords":["history","ancient","war","president","egypt","rome","civil"],"summary":"History is the story of what people did in the past. Primary sources, like letters and photos, help us learn it.","related":["Ancient Egypt","Civil rights","American Revolution"]},
+{"name":"Animals","keywords":["animal","animals","mammal","bird","reptile","insect","dinosaur"],"summary":"Animals are living things that eat, move, and grow. Scientists group them by shared features.","related":["Mammals","Insects","Dinosaurs"]},
+{"name":"Coding","keywords":["coding","code","programming","scratch","python","computer"],"summary":"Coding means giving a computer step-by-step instructions. It is a way to make games, art, and tools.","related":["Scratch","Python","Game design"]}
+],
+"sites":[
+{"title":"NASA Space Place","url":"https://spaceplace.nasa.gov/","desc":"Simple explanations, games, and activities about space and Earth science.","tags":["space","planets","earth","science"],"grades":["k-2","3-5"]},
+{"title":"NASA Climate Kids","url":"https://climatekids.nasa.gov/","desc":"Fun lessons on weather, climate, water, and energy.","tags":["climate","weather","water","energy"],"grades":["k-2","3-5"]},
+{"title":"NASA STEM Engagement","url":"https://www.nasa.gov/learning-resources/","desc":"Lessons, videos, and projects from NASA for all ages.","tags":["space","rocket","stem","mars","moon"],"grades":["6-8","9-12"]},
+{"title":"National Geographic Kids","url":"https://kids.nationalgeographic.com/","desc":"Animal facts, science, history, and geography for young readers.","tags":["animals","geography","science","history"],"grades":["k-2","3-5"]},
+{"title":"Britannica Kids","url":"https://kids.britannica.com/","desc":"A kid-friendly encyclopedia with reading levels for every age.","tags":["encyclopedia","animals","history","science","geography"],"grades":["k-2","3-5","6-8"]},
+{"title":"Britannica","url":"https://www.britannica.com/","desc":"A trusted encyclopedia with expert-written articles.","tags":["encyclopedia","history","science","biography"],"grades":["9-12"]},
+{"title":"Khan Academy","url":"https://www.khanacademy.org/","desc":"Free lessons and practice in math, science, history, and more.","tags":["math","algebra","geometry","science","history","fractions"],"grades":["3-5","6-8","9-12"]},
+{"title":"Math Is Fun","url":"https://www.mathsisfun.com/","desc":"Clear math explanations with pictures, games, and puzzles.","tags":["math","fractions","geometry","algebra","numbers"],"grades":["3-5","6-8"]},
+{"title":"PBS Kids","url":"https://pbskids.org/","desc":"Games and videos starring favorite characters, built for learning.","tags":["games","reading","math","science"],"grades":["k-2"]},
+{"title":"PBS LearningMedia","url":"https://www.pbslearningmedia.org/","desc":"Classroom videos and lessons aligned to standards.","tags":["video","history","science","math","teachers"],"grades":["6-8","9-12"]},
+{"title":"Smithsonian Learning Lab","url":"https://learninglab.si.edu/","desc":"Museum collections and classroom activities from the Smithsonian.","tags":["history","art","science","museum"],"grades":["6-8","9-12"]},
+{"title":"Library of Congress for Kids","url":"https://www.loc.gov/programs/teachers/","desc":"Primary sources like old photos, maps, and letters for classrooms.","tags":["history","primary sources","america","civil"],"grades":["6-8","9-12"]},
+{"title":"NOAA Ocean Service Education","url":"https://oceanservice.noaa.gov/education/","desc":"Ocean science lessons and facts from US government scientists.","tags":["ocean","sea","marine","coral","weather"],"grades":["6-8","9-12"]},
+{"title":"NOAA SciJinks","url":"https://scijinks.gov/","desc":"Weather and Earth science explained with games and videos.","tags":["weather","storm","hurricane","tornado","climate"],"grades":["3-5","6-8"]},
+{"title":"Ducksters","url":"https://www.ducksters.com/","desc":"Easy-to-read articles on history, science, and geography.","tags":["history","science","geography","ancient","egypt","rome"],"grades":["3-5","6-8"]},
+{"title":"Code.org","url":"https://code.org/","desc":"Free coding courses and the Hour of Code.","tags":["coding","programming","computer"],"grades":["k-2","3-5","6-8","9-12"]},
+{"title":"Scratch","url":"https://scratch.mit.edu/","desc":"Create stories, games, and animations with block coding.","tags":["coding","scratch","games","programming"],"grades":["3-5","6-8"]},
+{"title":"PhET Simulations","url":"https://phet.colorado.edu/","desc":"Interactive science and math simulations from the University of Colorado.","tags":["physics","chemistry","biology","math","simulation"],"grades":["6-8","9-12"]},
+{"title":"CK-12","url":"https://www.ck12.org/","desc":"Free textbooks and practice for math and science.","tags":["math","science","biology","chemistry","algebra"],"grades":["6-8","9-12"]},
+{"title":"OpenStax","url":"https://openstax.org/","desc":"Free peer-reviewed college and high school textbooks.","tags":["textbook","math","physics","biology","history"],"grades":["9-12"]},
+{"title":"National Park Service Kids","url":"https://www.nps.gov/kids/","desc":"Junior Ranger activities, parks, wildlife, and history.","tags":["parks","animals","history","nature"],"grades":["k-2","3-5"]},
+{"title":"EPA Students","url":"https://www.epa.gov/students","desc":"Learn about the environment, recycling, and clean water.","tags":["environment","recycling","water","climate"],"grades":["3-5","6-8"]},
+{"title":"TED-Ed","url":"https://ed.ted.com/","desc":"Short animated lessons on almost any subject.","tags":["video","science","history","literature"],"grades":["6-8","9-12"]},
+{"title":"DocsTeach (National Archives)","url":"https://docsteach.org/","desc":"Activities built on real historical documents.","tags":["history","primary sources","president","civil","revolution"],"grades":["6-8","9-12"]},
+{"title":"ReadWorks","url":"https://www.readworks.org/","desc":"Free reading passages and questions.","tags":["reading","passages","comprehension"],"grades":["3-5","6-8"]}
+]
+}

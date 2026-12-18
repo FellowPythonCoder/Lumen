@@ -1,0 +1,6 @@
+wikipedia.org/*
+wikimedia.org/*
+wikiwand.com/*
+dbpedia.org/*
+everybodywiki.com/*
+wikidata.org/*
